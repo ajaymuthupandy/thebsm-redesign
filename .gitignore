@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# qa / audit output
+qa/
+qa-live/
+audit/
+*.log
